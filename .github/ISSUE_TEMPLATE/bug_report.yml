@@ -1,0 +1,44 @@
+name: Bug Report
+description: 反馈 PobBot（iOS / macOS / 远程宿主）遇到的 Bug 或闪退问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台 / Platform
+      options:
+        - iOS (iPhone / iPad)
+        - macOS
+        - 远程宿主 (pob-hostd / ACP)
+        - 双端同步 (iCloud)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本号与构建号 / Version & Build
+      placeholder: 例如：1.0.1 (2026122304) · iOS 18.x / macOS 15.x
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤 / Steps to Reproduce
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 出现异常 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期表现 vs 实际表现 / Expected vs Actual
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图、录屏或补充信息（请勿粘贴明文 API Key 或隐私内容）
+      required: false

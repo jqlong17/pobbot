@@ -1,0 +1,15 @@
+PobBot Software License & Repository Notice
+
+Copyright (c) 2026 PobBot. All rights reserved.
+
+1. Repository Documentation
+The documentation, release notes, and issue templates in this repository are provided for public reference and user feedback for PobBot.
+
+2. PobBot Client Applications & Core Engine
+PobBot for iOS, PobBot for macOS, and associated binary releases distributed via the App Store, TestFlight, GitHub Releases, or pobbot.com are proprietary commercial software.
+- You may download and use the Free Tier of PobBot free of charge for personal or commercial productivity.
+- Pro features require an active App Store subscription, Lifetime purchase, or valid macOS License Key.
+- Redistribution, reverse engineering, or unauthorized commercial resale of the compiled binaries is prohibited without prior written consent.
+
+3. Third-Party Open-Source Components
+PobBot incorporates third-party open-source software (including llama.cpp under the MIT License) and supports on-demand downloads of third-party open-weight models (such as MNN-Pocket-0.3B under the Apache-2.0 License). All third-party components remain subject to their respective licenses.

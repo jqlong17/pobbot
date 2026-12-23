@@ -1,0 +1,30 @@
+name: Feature Request
+description: 为 PobBot 提出新功能想法或体验优化建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么痛点？ / Problem Statement
+      placeholder: 描述你日常使用中遇到的具体场景与不便之处
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案 / Proposed Solution
+      placeholder: 你希望 PobBot 如何支持这一能力？
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 涉及端 / Target Platform
+      options:
+        - iOS + macOS 双端
+        - 仅 iOS
+        - 仅 macOS
+        - 远程宿主 (pob-hostd / CLI)
+    validations:
+      required: false
